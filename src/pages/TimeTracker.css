@@ -1,0 +1,372 @@
+
+.time-tracker-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 8px 0 40px;
+  color: #493b43;
+}
+
+.tracker-intro {
+  padding: 28px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #fff0f4, #f9e5ed);
+}
+
+.tracker-eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: #b66c88;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.tracker-intro h2 {
+  margin: 0 0 10px;
+  color: #74465b;
+  font-size: 26px;
+}
+
+.tracker-intro p:last-child {
+  margin: 0;
+  color: #806c77;
+  line-height: 1.6;
+}
+
+.tracker-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tracker-stat-card,
+.tracker-main-card {
+  padding: 24px;
+  border: 1px solid #f0e2e8;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(120, 75, 95, 0.05);
+}
+
+.tracker-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tracker-stat-card span {
+  color: #887681;
+  font-size: 13px;
+}
+
+.tracker-stat-card strong {
+  color: #a85d7c;
+  font-size: 23px;
+}
+
+.tracker-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.tracker-section-heading h3 {
+  margin: 0;
+  color: #69485a;
+  font-size: 19px;
+}
+
+.timer-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #f6edf1;
+  color: #967487;
+  font-size: 12px;
+}
+
+.timer-status.running {
+  background: #e8f5ed;
+  color: #43815d;
+}
+
+.tracker-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tracker-form-group label {
+  color: #705765;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tracker-form-group input,
+.tracker-form-group select,
+.tracker-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #eadde3;
+  border-radius: 10px;
+  outline: none;
+  background: #fffdfd;
+  color: #493b43;
+  font: inherit;
+  font-size: 14px;
+}
+
+.tracker-form-group input:focus,
+.tracker-form-group select:focus,
+.tracker-form-group textarea:focus {
+  border-color: #c77d9a;
+  box-shadow: 0 0 0 3px rgba(199, 125, 154, 0.12);
+}
+
+.tracker-form-group textarea {
+  resize: vertical;
+}
+
+.selected-hobby-note {
+  color: #887681;
+  font-size: 13px;
+}
+
+.timer-display {
+  margin: 28px 0;
+  color: #a85d7c;
+  font-size: clamp(42px, 8vw, 64px);
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.timer-button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.timer-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.timer-button.primary {
+  background: #b96f8d;
+  color: white;
+}
+
+.timer-button.secondary {
+  background: #f2e4ea;
+  color: #8c5670;
+}
+
+.timer-button.finish {
+  background: #718f7b;
+  color: white;
+}
+
+.manual-log-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+}
+
+.manual-log-form .tracker-form-group:nth-last-of-type(1),
+.manual-log-form button {
+  grid-column: 1 / -1;
+}
+
+.empty-time-logs {
+  padding: 35px 15px;
+  color: #9a8490;
+  text-align: center;
+}
+
+.empty-time-logs span {
+  display: block;
+  margin-bottom: 10px;
+  color: #c77d9a;
+  font-size: 32px;
+}
+
+.empty-time-logs p {
+  margin: 0 0 6px;
+  color: #765b69;
+}
+
+.empty-time-logs small {
+  font-size: 12px;
+}
+
+.time-log-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.time-log-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #f1e8ec;
+}
+
+.time-log-item:last-child {
+  border-bottom: none;
+}
+
+.time-log-content h4 {
+  margin: 0 0 7px;
+  color: #70495d;
+  font-size: 15px;
+}
+
+.time-log-content p {
+  margin: 0 0 7px;
+  color: #786773;
+  font-size: 13px;
+}
+
+.time-log-content small {
+  color: #a08d97;
+  font-size: 12px;
+}
+
+.time-log-content .time-log-notes {
+  margin-top: 9px;
+  color: #927d88;
+  white-space: pre-wrap;
+}
+
+.delete-log-button {
+  padding: 7px 12px;
+  border: 1px solid #efd9e2;
+  border-radius: 8px;
+  background: #fff7fa;
+  color: #a65f7b;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .tracker-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .manual-log-form {
+    grid-template-columns: 1fr;
+  }
+
+  .manual-log-form .tracker-form-group,
+  .manual-log-form button {
+    grid-column: 1;
+  }
+
+  .tracker-main-card {
+    padding: 18px;
+  }
+
+  .tracker-intro {
+    padding: 22px;
+  }
+
+  .timer-display {
+    letter-spacing: 2px;
+  }
+}
+
+
+.hobby-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.hobby-progress-item {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f1e8ec;
+}
+
+.hobby-progress-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.hobby-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.hobby-progress-heading h4 {
+  margin: 0 0 5px;
+  color: #70495d;
+  font-size: 14px;
+}
+
+.hobby-progress-heading p {
+  margin: 0;
+  color: #9a8490;
+  font-size: 12px;
+}
+
+.hobby-progress-heading strong {
+  color: #a85d7c;
+  font-size: 16px;
+}
+
+.hobby-progress-track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #f5e9ee;
+}
+
+.hobby-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #d99bb2, #ae6382);
+  transition: width 0.3s ease;
+}
+
+.hobby-progress-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 9px;
+  color: #9a8490;
+  font-size: 11px;
+}
+
+.hobby-goal-completed {
+  color: #56846a;
+  font-weight: 600;
+}
+
+.hobby-over-goal {
+  color: #a85d7c;
+  font-weight: 600;
+}

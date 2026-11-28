@@ -1,0 +1,56 @@
+.hobby-progress {
+  padding: 18px;
+  margin-bottom: 14px;
+  border: 1px solid #f0e2e8;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.hobby-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.hobby-progress-header h4 {
+  margin: 0 0 6px;
+  color: #70495d;
+  font-size: 15px;
+}
+
+.hobby-progress-header span {
+  color: #9a8490;
+  font-size: 12px;
+}
+
+.hobby-progress-header strong {
+  color: #b96f8d;
+  font-size: 18px;
+}
+
+.hobby-progress-track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #f5eaf0;
+}
+
+.hobby-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d99ab2, #b96f8d);
+  transition: width 0.3s ease;
+}
+
+.hobby-progress-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  color: #947b89;
+  font-size: 12px;
+}

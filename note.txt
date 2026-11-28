@@ -1,0 +1,50 @@
+Giai đoạn 1 – Xây dựng nền tảng
+- Khởi tạo dự án React + Vite.
+- Xây dựng giao diện tổng thể.
+- Tạo Sidebar và Dashboard.
+- Xây dựng 7 danh mục sở thích.
+- Chức năng thêm, sửa, xóa sở thích.
+
+
+
+Giai đoạn 2 – Quản lý thời gian
+- Time Tracker.
+- Nhập thời gian thực hiện.
+- Lưu nhật ký hoạt động.
+- Tính tổng số giờ.
+- Xây dựng mục tiêu 500 giờ.
+- Cập nhật danh sách sở thích theo danh sách đính kèm
+
+
+
+Giai đoạn 3 – Lập kế hoạch
+- Lịch ngày, tuần, tháng.
+- Phân bổ thời gian.
+- Tự động tính ngày hoàn thành.
+- So sánh kế hoạch và thực tế.
+- Thống kê thời gian theo ngày, tuần, tháng và năm.
+- Biểu đồ thời gian thực hiện theo từng sở thích.
+- Thống kê mức độ duy trì thói quen.
+- Phân tích tiến độ chinh phục mục tiêu 500 giờ.
+- Báo cáo tổng kết hành trình sở thích.
+
+
+Giai đoạn 4 – Phân tích và thành tựu
+- Dashboard thống kê.
+- Biểu đồ tiến độ.
+- Huy hiệu.
+- Thống kê theo từng nhóm.
+- Báo cáo tháng và năm.
+
+
+Giai đoạn 5 – Nhật ký và phát triển
+- Nhật ký hình ảnh.
+- Quản lý chi phí.
+- Thư viện khám phá sở thích.
+
+
+
+Giai đoạn 6 – Nâng cấp hệ thống
+- Tích hợp AI.
+- Responsive trên điện thoại.
+- Triển khai website trực tuyến.

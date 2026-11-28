@@ -1,0 +1,55 @@
+.hobby-category-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.hobby-category-group {
+  padding: 22px;
+  border: 1px solid #f0e2e8;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.hobby-category-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.hobby-category-heading .category-large-icon {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #755366;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hobby-category-heading h3 {
+  margin: 0 0 5px;
+  color: #69485a;
+  font-size: 19px;
+}
+
+.hobby-category-heading p {
+  margin: 0 0 5px;
+  color: #9a8490;
+  font-size: 12px;
+}
+
+.hobby-category-heading span {
+  color: #b66c88;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .hobby-category-group {
+    padding: 15px;
+  }
+}

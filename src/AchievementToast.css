@@ -1,0 +1,41 @@
+.achievement-unlock-toast {
+  position: fixed;
+  z-index: 1200;
+  top: 22px;
+  right: 24px;
+  width: min(390px, calc(100vw - 32px));
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 16px;
+  border: 1px solid #edcfdd;
+  border-radius: 17px;
+  background: rgba(255, 250, 252, .97);
+  box-shadow: 0 12px 36px rgba(105, 65, 83, .18);
+  animation: achievement-toast-in .28s ease-out;
+}
+.achievement-unlock-toast-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(145deg, #e6a6bf, #b96f91);
+  font-size: 25px;
+}
+.achievement-unlock-toast-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.achievement-unlock-toast-copy strong { color: #805469; font-size: 12px; }
+.achievement-unlock-toast-copy span { color: #b66f90; font-size: 14px; font-weight: 800; }
+.achievement-unlock-toast button {
+  border: 0;
+  background: transparent;
+  color: #a78e9b;
+  font-size: 23px;
+  cursor: pointer;
+}
+@keyframes achievement-toast-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
